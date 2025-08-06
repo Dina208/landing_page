@@ -1,0 +1,80 @@
+/* Perks Section */
+.perks-section {
+    padding: 6rem 2rem;
+    background-color: var(--cyan-color);
+    color: var(--white-color);
+}
+
+.perks-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.perks-title-wrapper .section-title {
+    font-size: 3.5rem;
+    color: var(--white-color);
+    text-align: left;
+}
+
+.perks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.perk-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.perk-item:hover {
+    transform: scale(1.05);
+}
+
+.perk-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.perk-item:hover .perk-icon {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.15) rotate(-5deg);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.perk-icon svg {
+    stroke: var(--white-color);
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.perk-item:hover .perk-icon svg {
+    transform: scale(1.1);
+}
+
+.perk-name {
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: left;
+    color: var(--white-color);
+    transition: all 0.3s ease;
+}
+
+.perk-item:hover .perk-name {
+    color: rgba(255, 255, 255, 0.9);
+}

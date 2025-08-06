@@ -1,0 +1,49 @@
+/* About Section */
+.about-section {
+    padding: 6rem 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Parallax effect */
+    position: relative;
+    color: var(--white-color);
+}
+
+.about-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+}
+
+.about-content-box {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(35, 40, 38, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+}
+
+.about-content-box .tag {
+    background-color: var(--cyan-color);
+    color: var(--dark-color);
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.about-content-box p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.about-content-box p:first-of-type {
+    font-weight: 600;
+    margin-bottom: 1rem;
+} 

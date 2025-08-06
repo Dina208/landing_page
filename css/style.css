@@ -1,0 +1,53 @@
+@import url("sections/header.css");
+@import url("sections/hero.css");
+@import url("sections/membership.css");
+@import url("sections/about.css");
+@import url("sections/perks.css");
+@import url("sections/community.css");
+@import url("sections/testimonials.css");
+@import url("sections/gallery.css");
+@import url("sections/cta.css");
+@import url("sections/footer.css");
+
+:root {
+    --primary-color: #4A7729; /* A green from the image */
+    --secondary-color: #E9F5E3; /* A light green from the image */
+    --cyan-color: #67e8f9; /* A nice cyan-300 */
+    --dark-color: #232826;
+    --text-color: #555;
+    --light-grey-color: #f4f4f4;
+    --white-color: #ffffff;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-color);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+} 

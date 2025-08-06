@@ -1,0 +1,129 @@
+/* Membership Section */
+.membership-section {
+    padding: 4rem 0;
+    background-color: var(--white-color);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+    max-width: 500px;
+    margin: 0;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 0;
+    color: var(--dark-color);
+}
+
+.view-all-link {
+    color: var(--dark-color);
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.plan-card {
+    background-color: var(--white-color);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+.plan-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.12);
+}
+
+.plan-img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.plan-card:hover .plan-img {
+    transform: scale(1.1);
+}
+
+.plan-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin-bottom: 1.5rem;
+}
+
+.plan-title {
+    font-size: 1.5rem;
+    color: var(--dark-color);
+}
+
+.plan-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin: 0.5rem 0;
+}
+
+.plan-period {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.plan-description {
+    flex-grow: 1;
+}
+
+.btn-accent, .btn-outline {
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+.plan-card:hover .btn-accent, .plan-card:hover .btn-outline {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(103, 232, 249, 0.4);
+}
+
+.btn-accent {
+    background-color: var(--cyan-color);
+    color: var(--white-color);
+    text-align: center;
+    border: 1px solid var(--cyan-color);
+}
+
+.btn-accent:hover {
+    background-color: var(--white-color);
+    color: var(--cyan-color);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--cyan-color);
+    border: 1px solid var(--cyan-color);
+    text-align: center;
+}
+
+.btn-outline:hover {
+    background-color: var(--cyan-color);
+    color: var(--white-color);
+    border-color: var(--cyan-color);
+} 

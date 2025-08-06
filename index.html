@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hubitat - Coworking Space</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta8SraX+KeFlJcFKTxDBzXwB5q8jtYekYl3HUPzYb/pr=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="main-header" data-include="sections/header.html"></header>
+
+    <main>
+      <section
+        id="hero"
+        class="hero-section"
+        data-include="sections/hero.html"
+      ></section>
+      <section
+        id="membership"
+        class="membership-section"
+        data-include="sections/membership.html"
+      ></section>
+      <section
+        id="about"
+        class="about-section"
+        data-include="sections/about.html"
+      ></section>
+      <section
+        id="perks"
+        class="perks-section"
+        data-include="sections/perks.html"
+      ></section>
+      <section
+        id="community"
+        class="community-section"
+        data-include="sections/community.html"
+      ></section>
+      <section
+        id="testimonials"
+        class="testimonials-section"
+        data-include="sections/testimonials.html"
+      ></section>
+      <section
+        id="gallery"
+        class="gallery-section"
+        data-include="sections/gallery.html"
+      ></section>
+      <section
+        id="contact"
+        class="cta-section"
+        data-include="sections/cta.html"
+      ></section>
+    </main>
+
+    <footer
+      class="main-footer-section"
+      data-include="sections/footer.html"
+    ></footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll("[data-include]");
+        elements.forEach((el) => {
+          const filePath = el.getAttribute("data-include");
+          fetch(filePath)
+            .then((response) =>
+              response.ok
+                ? response.text()
+                : Promise.reject(`File not found: ${filePath}`)
+            )
+            .then((data) => {
+              el.innerHTML = data;
+            })
+            .catch((error) => console.error("Error loading section:", error));
+        });
+      });
+    </script>
+  </body>
+</html>
